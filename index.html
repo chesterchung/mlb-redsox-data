@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="2016 至 2026 年 Boston Red Sox MLB 交易大限交易紀錄" />
+    <title>Red Sox 交易大限資料庫｜2016–2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__stripe"></div>
+      <div class="hero__inner">
+        <p class="eyebrow">BOSTON RED SOX · TRADE DEADLINE ARCHIVE</p>
+        <h1>交易大限<br /><span>2016—2026</span></h1>
+        <p class="intro">紅襪在交易大限前後完成的主要球員交易，涵蓋補強與出清。</p>
+        <dl class="summary" id="summary"></dl>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls" aria-label="資料篩選">
+        <div class="controls__topline">
+          <p><span class="dot"></span>截止日交易紀錄</p>
+          <p id="result-count" aria-live="polite"></p>
+        </div>
+        <div class="filter-row">
+          <label class="select-label" for="year-filter">球季</label>
+          <select id="year-filter">
+            <option value="all">所有年度</option>
+          </select>
+          <div class="direction-filter" role="group" aria-label="交易方向">
+            <button class="filter-button is-active" data-direction="all">全部</button>
+            <button class="filter-button" data-direction="in">交易入隊</button>
+            <button class="filter-button" data-direction="out">交易離隊</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="trade-list" class="trade-list" aria-label="交易列表"></section>
+    </main>
+
+    <footer>
+      <p>資料範圍：交易大限前後的主要交易；不含自由球員簽約、DFA 與一般名單異動。</p>
+      <p>2026 資料截至 2026/08/11。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
